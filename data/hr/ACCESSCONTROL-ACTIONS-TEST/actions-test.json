@@ -19781,6 +19781,20 @@
 		"code": "null",
 		"leftIcon": "editor:insert-chart",
 		"path": "Finance.Budget and Controls.Modify Budget Before Approve"
-      }
+      },
+    {
+      "id": 2932,
+      "name": "Modify Opening Balance",
+      "url": "url",
+      "parentModule": "",
+      "displayName": "Modify Opening Balance",
+      "orderNumber": 11,
+      "enabled": true,
+      "serviceCode": "FinanceAdmin",
+      "code": "null",
+      "leftIcon": "editor:insert-chart",
+      "path": "Finance.Year End Activities.Modify Opening Balance",
+      "navigationURL": "services/EGF/transactionsummary/search/edit"
+    }
   ]
 }
